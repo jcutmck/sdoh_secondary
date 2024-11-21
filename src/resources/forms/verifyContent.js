@@ -27,15 +27,15 @@ class FormField {
     new FormField('firstName', 'First Name', 'text',
       [
         Yup.string()
-          .matches(/^[a-zA-Z]+$/, "Only alphabetic characters are allowed")
-          .max(20, "First name must be at most 20 characters")
+          .matches(/^[a-zA-Z ]+$/, "Numbers/special characters not allowed. Use spaces instead of hyphens (\"-\")")
+          .max(32, "32 character maximum")
           .required("First name is required")
       ]),
     new FormField('lastName', 'Last Name', 'text',
       [
         Yup.string()
-          .matches(/^[a-zA-Z]+$/, "Only alphabetic characters are allowed")
-          .max(20, "Last name must be at most 20 characters")
+          .matches(/^[a-zA-Z ]+$/, "Numbers/special characters not allowed. Use spaces instead of hyphens (\"-\")")
+          .max(32, "32 character maximum")
           .required("Last name is required")
       ]),
     new FormField('dob', 'Date of Birth', 'date',

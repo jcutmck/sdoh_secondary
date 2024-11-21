@@ -232,7 +232,9 @@
     "options": {
       "I agree": "Estoy de acuerdo",
       "I do not agree": "no estoy de acuerdo",
-      "Does not apply": "No aplica"
+      "Does not apply": "No aplica",
+      "AGREE": "Estoy de acuerdo",
+      "Do not agree": "no estoy de acuerdo"
     }
   },
   "I agree to let UT Medical Center share the information I give here with its affiliates to better understand community needs.": "Acepto permitir que UT Medical Center comparta la información que proporciono aquí con sus afiliados para comprender mejor las necesidades de la comunidad.",
@@ -240,7 +242,9 @@
     "options": {
       "I agree": "Estoy de acuerdo",
       "I do not agree": "no estoy de acuerdo",
-      "Does not apply": "No aplica"
+      "Does not apply": "No aplica",
+      "AGREE": "Estoy de acuerdo",
+      "Do not agree": "no estoy de acuerdo"
     }
   },
   "First Name": "Nombre de pila",

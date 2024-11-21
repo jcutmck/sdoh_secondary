@@ -232,7 +232,9 @@
     "options": {
       "I agree": "I agree",
       "I do not agree": "I do not agree",
-      "Does not apply": "Does not apply"
+      "Does not apply": "Does not apply",
+      "AGREE": "I agree",
+      "Do not agree": "I do not agree"
     }
   },
   "I agree to let UT Medical Center share the information I give here with its affiliates to better understand community needs.": "I agree to let UT Medical Center share the information I give here with its affiliates to better understand community needs.",
@@ -240,7 +242,9 @@
     "options": {
       "I agree": "I agree",
       "I do not agree": "I do not agree",
-      "Does not apply": "Does not apply"
+      "Does not apply": "Does not apply",
+      "AGREE": "I agree",
+      "Do not agree": "I do not agree"
     }
   },
   "First Name": "First Name",

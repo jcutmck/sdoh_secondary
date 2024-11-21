@@ -118,7 +118,7 @@ function VerifyVisit() {
         }
     }, [isVerified, addresses, navigate, verificationToken, cspNonce]);
     
-    console.log("v1.0")
+    console.log("v1.0.04")
     return (
         <NavigationControl redirectPath="/">
             <div>

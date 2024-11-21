@@ -259,9 +259,9 @@ class FormField {
         'I agree to let UT Medical Center and its affiliates share the information I give here with local groups to help find resources for me.',
         'radio',
         [
-          { value: 'I agree', label: 'I agree' },
-          { value: 'I do not agree', label: 'I do not agree' },
-          { value: 'Does not apply', label: 'Does not apply' },
+          { value: 'AGREE', label: 'I agree' },
+          { value: 'Do not agree', label: 'I do not agree' },
+         // { value: 'Does not apply', label: 'Does not apply' },
         ]
       ),
       new FormField(
@@ -269,9 +269,9 @@ class FormField {
         'I agree to let UT Medical Center share the information I give here with its affiliates to better understand community needs.',
         'radio',
         [
-          { value: 'I agree', label: 'I agree' },
-          { value: 'I do not agree', label: 'I do not agree' },
-          { value: 'Does not apply', label: 'Does not apply' },
+          { value: 'AGREE', label: 'I agree' },
+          { value: 'Do not agree', label: 'I do not agree' },
+          //{ value: 'Does not apply', label: 'Does not apply' },
         ]
       ),      
   ];
